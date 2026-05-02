@@ -1,22 +1,16 @@
 
-<h1 align="center">Olá! Eu sou a Janayna Mirelly 👋</h1>
+<h1 align="center">Olá! Eu sou o Ricardo Amorim 👋</h1>
 
 <p align="center">
- 💻 **Desenvolvedora Front-End em formação**  
-🎓 **Graduanda em Análise e Desenvolvimento de Sistemas – Senac (5º semestre)**  
-🚀 **Buscando oportunidades em vagas Júnior na área de Desenvolvimento Web**  
-📍 **Brasil**
+ 💼 **QA Test Analyst | Automation**  
+🏢 **Tata Consultancy Services**  
+📍 **São Paulo, SP, Brasil**  
+🔎 **Qualidade de software, testes manuais e automação**
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/janayna-mirelly-5aa8855/">
+  <a href="https://www.linkedin.com/in/ricardoamorimti/">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white">
-  </a>
-  <a href="mailto:janaynamirelly@gmail.com">
-    <img src="https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white">
-  </a>
-  <a href="https://janamirelly.github.io/Portfolio/">
-    <img src="https://img.shields.io/badge/Portfólio-000?style=for-the-badge&logo=google-chrome&logoColor=white">
   </a>
 </p>
 
@@ -24,61 +18,78 @@
 
 ### ✨ Sobre mim
 
-Sou apaixonada por tecnologia e estou em transição de carreira para a área de **desenvolvimento web**. Tenho me dedicado intensamente aos estudos de **HTML, CSS, JavaScript, Node.js e React**, com foco em construir interfaces modernas, acessíveis e responsivas.  
+Acredito que a melhor forma de aprender é estar envolvido com discussões que buscam melhorias contínuas das pessoas e das coisas criadas por elas. Tenho mais de 15 anos de experiência na área de tecnologia, com atuação em operação, homologação e área de negócios.
 
-Meu objetivo é iniciar minha trajetória profissional como **Desenvolvedora Front-End Júnior**, aplicando boas práticas de código, aprendizado contínuo e colaboração em equipe. 
-
----
-
-### 🛠 Tecnologias
-
-<div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="45" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="45" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="45" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" width="45">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="45">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="45">
- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" width="45">
- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="45">
-  
-</div>
+Atualmente trabalho com qualidade de software em projetos ágeis de sistemas bancários, varejo e sites de comércio eletrônico. Contribuo para a garantia da qualidade das entregas com planejamento e execução de testes manuais e automatizados usando linguagens e frameworks modernos.
 
 ---
 
-### 💼 Projetos em destaque
-- 🏦 [**NexaBank**](https://janamirelly.github.io/Projeto-Nexabank/) – Interface de banco digital desenvolvida com **HTML, CSS e JavaScript**, simulando funcionalidades de login e experiência de usuário de um app financeiro moderno.  
-- 🎯 [**Calculadora de IMC**](https://janamirelly.github.io/Portfolio/imc_calculator.html) – App que calcula o IMC e classifica o resultado com base no peso e altura do usuário.  
-- 🧩 [**Jogo de Adivinhação**](https://janamirelly.github.io/Portfolio/todo.html) – Projeto interativo com JavaScript puro para praticar lógica e manipulação do DOM.  
-- 💼 [**Currículo Online**](https://janamirelly.github.io/Curriculo/) – Página pessoal criada com HTML e CSS para destacar habilidades, portfólio e contato.
+### 💼 Experiência
+
+- **Especialista em testes** — Tata Consultancy Services
+  - nov de 2025 - presente | São Paulo, SP
+- **QA Test Analyst** — Banco Sofisa S/A
+  - nov de 2020 - nov de 2025 | São Paulo, SP
+  - Atuação em squads ágeis com foco em Net Promoter Score
+  - Principais atividades: planejamento de testes, estimativas de escopo, prazos e recursos
+  - Ferramentas: Playwright + JavaScript, BrowserStack, TestPlan, Azure, JMeter, Postman, Ruby + Capybara + Cucumber, Cypress
+- **QA Test Analyst** — Mttechne Gestão, Soluções em TI, Operações e Negócios Ltda
+  - mai de 2019 - nov de 2020 | São Paulo, SP
+  - Projetos para Banco Sofisa S/A e EdenRed Brasil
+  - Automação de testes com C#, Selenium e Nunit
+- **Analista de negócios** — HiperStream Inc.
+  - abr de 2017 - abr de 2019 | São Paulo, SP
+  - Atendimento e especificação funcional para clientes como CSU, Carrefour e Banco Inter
+  - Uso de metodologias Cascata e Ágil (Scrum)
 
 ---
 
-### 📚 Formação e estudos complementares
-- **Análise e Desenvolvimento de Sistemas – Senac EAD** (em andamento)  
-- **Formação Carreira Front-End – Alura** (em andamento).
-- **Formação Carreira Back-End – Alura** (em andamento).
+### 🎓 Formação acadêmica
+
+- **MBA em Data Science e Analytics** — USP/Esalq
+  - abr de 2024 - jun de 2025
+- **Análise e Desenvolvimento de Sistemas** — Estácio
+  - 2015 - 2020
 
 ---
 
+### 🏅 Certificações
 
-### 📊 GitHub Stats
+- **Fundamentals of Quality Assurance Engineer** — Udemy (mar de 2026)
+- **Tricentis Tosca Fundamentals − Optimizing test automation with centralized test data (AS2)** — Tricentis (dez de 2025)
+- **Automação de testes** — perfil do LinkedIn lista mais certificações
 
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=janamirelly&show_icons=true&theme=tokyonight" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=janamirelly&layout=compact&langs_count=7&theme=tokyonight" />
-</div>
+---
+
+### 🛠 Competências
+
+- Automação de testes
+- TestPlan
+- Playwright
+- Cypress
+- JMeter
+- Postman
+- Testes de API
+- Ruby + Capybara + Cucumber
+- C# + Selenium + Nunit
+- Azure DevOps
+
+---
+
+### 🗣 Idiomas
+
+- Português — nativo
+- Inglês — básico
 
 ---
 
 ### 📫 Contato
-💼 [LinkedIn](https://www.linkedin.com/in/janayna-mirelly-dev)  
-💻 [Portfólio no GitHub](https://janamirelly.github.io/Portfolio/)  
-📧 janaynamirelly@gmail.com  
+- LinkedIn: https://www.linkedin.com/in/ricardoamorimti/
+- Localização: São Paulo, São Paulo, Brasil
 
 ---
 
-⭐ *“Cada linha de código é um passo em direção ao meu objetivo.”*
+⭐ *“A melhor forma de aprender é estar envolvido com discussões que buscam melhorias contínuas.”*
 
 
 
