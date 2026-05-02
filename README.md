@@ -47,7 +47,7 @@ Atualmente trabalho com qualidade de software em projetos ágeis de sistemas ban
 ### 🎓 Formação acadêmica
 
 - **MBA em Data Science e Analytics** — USP/Esalq
-  - abr de 2024 - jun de 2025
+  - abr de 2024 - Incompleto
 - **Análise e Desenvolvimento de Sistemas** — Estácio
   - 2015 - 2020
 
@@ -79,7 +79,7 @@ Atualmente trabalho com qualidade de software em projetos ágeis de sistemas ban
 ### 🗣 Idiomas
 
 - Português — nativo
-- Inglês — básico
+- Inglês — Intermediário
 
 ---
 
@@ -91,8 +91,6 @@ Atualmente trabalho com qualidade de software em projetos ágeis de sistemas ban
 
 ⭐ *“A melhor forma de aprender é estar envolvido com discussões que buscam melhorias contínuas.”*
 
-
-
-
+<!-- profile README refresh -->
 
 
