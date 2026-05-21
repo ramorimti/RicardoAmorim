@@ -47,7 +47,9 @@ Atualmente trabalho com qualidade de software em projetos ágeis de sistemas ban
 ### 🎓 Formação acadêmica
 
 - **MBA em Data Science e Analytics** — USP/Esalq
-  - abr de 2024 - Incompleto
+  - abr de 2024 - Incompleto 
+- **Pós-Graduação em Engenharia de Software** — Estácio
+  - 2021 - 2021
 - **Análise e Desenvolvimento de Sistemas** — Estácio
   - 2015 - 2020
 
